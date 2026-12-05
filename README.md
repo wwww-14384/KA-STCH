@@ -26,7 +26,6 @@ Stock time series forecasting is hindered by three intertwined challenges: entan
 
 ![Uploading image.png…]()
 
-
 | Component | Role | Implementation |
 | --- | --- | --- |
 | **STR** (Spatio-Temporal Representation) | Sequentially aggregates temporal dynamics (per stock) and cross-sectional spatial dependencies (across stocks) before any relational modeling. | `KASTCH.py`: `TAttention`, `SAttention`, `SelfAttention2D_F`, `SelfAttention2D_N` |
