@@ -24,7 +24,8 @@ Stock time series forecasting is hindered by three intertwined challenges: entan
 
 ## Framework Overview
 
-![Uploading image.png…]()
+<img width="865" height="451" alt="image" src="https://github.com/user-attachments/assets/49f5d4f8-7514-409a-b73d-5366bb66f13f" />
+
 
 | Component | Role | Implementation |
 | --- | --- | --- |
